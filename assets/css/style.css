@@ -1,0 +1,53 @@
+* {
+
+}
+
+body{
+     background-image: url(../img/imagem-fundo.jpg);
+     background-size: cover;
+     padding: 10vw 100%vh;
+}
+main {
+  margin-top: 100px;
+  margin-left: 550px;
+  width: 600px;
+  padding: 5vw 5vh;
+    background-color: #4b5c49;
+    align-items: center;
+}
+div{
+    flex-direction: column;
+    display: flex;
+}
+h1{
+    text-align: center;
+    color: #fff;
+}
+p{
+    text-align: center;
+    color: #fff;
+}
+img{
+    margin-top: 25px;
+    margin-left: 80px;
+    width: 450px;
+    align-items: center;
+
+}
+input{
+    height: 20px;
+
+}
+
+button{
+    color: #fff;
+    height: 35px;
+    background-color: #f1c21a;
+    border: #fff;
+    border-radius: 10px;
+}
+label{
+    color: #fff;
+    display: flex;
+    
+}
